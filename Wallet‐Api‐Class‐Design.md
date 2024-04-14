@@ -10,13 +10,7 @@ This is a high security application that is designed to be more secure than Meta
 
 # Domain Layer
 
-## Standard Networks and Imported Networks
-
-## User Accounts
-
-## Standard Tokens and Imported Tokens
 ![image](https://github.com/AccumulateSwap/WalletApi/assets/166320432/c245d496-05dc-4a7c-901b-2c2e70102d47)
-
 
 # Service Layer
 
