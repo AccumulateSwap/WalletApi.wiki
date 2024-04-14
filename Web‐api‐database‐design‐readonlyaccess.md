@@ -4,9 +4,11 @@ This is the read-only view of the database
 # Design
 
 ## Network
-![image](https://github.com/AccumulateSwap/WalletApi/assets/166320432/6074ac87-9c87-459e-bb7e-972985ce1fcc)
 
 ![image](https://github.com/AccumulateSwap/WalletApi/assets/166320432/5ddd2d4c-398e-4e87-8f99-bd1a30b6498d)
+
+![image](https://github.com/AccumulateSwap/WalletApi/assets/166320432/6074ac87-9c87-459e-bb7e-972985ce1fcc)
+
 
 ## Account
 
